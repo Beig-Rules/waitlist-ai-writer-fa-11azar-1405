@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نویسنده هوشمند فارسی | لیست انتظار</title>
+<style>
+:root { --bg:#0a0a0a; --fg:#eee; --accent:#7c3aed; --card:#161616; }
+body.light { --bg:#fff; --fg:#111; --accent:#6d28d9; --card:#f8f8f8; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:Vazirmatn,Tahoma,sans-serif; background:var(--bg); color:var(--fg); }
+.container { max-width:900px; margin:0 auto; padding:20px; }
+header { display:flex; justify-content:space-between; align-items:center; padding:20px 0; }
+.toggle { cursor:pointer; padding:8px 16px; border:1px solid var(--accent); border-radius:20px; }
+.hero { text-align:center; padding:80px 0; }
+h1 { font-size:3rem; margin-bottom:20px; }
+.badge { background:var(--accent); color:#fff; padding:6px 16px; border-radius:20px; font-size:0.9rem; }
+form { display:flex; gap:10px; max-width:500px; margin:40px auto; }
+input { flex:1; padding:14px; border-radius:8px; border:1px solid #444; background:var(--card); color:var(--fg); }
+button { padding:14px 28px; background:var(--accent); color:#fff; border:none; border-radius:8px; cursor:pointer; font-weight:bold; }
+.features { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; margin:60px 0; }
+.feat { background:var(--card); padding:24px; border-radius:12px; }
+footer { text-align:center; padding:40px; opacity:0.6; }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+<header>
+<div>نویسنده‌یار</div>
+<div class="toggle" onclick="document.body.classList.toggle('light')">تم/روشن</div>
+</header>
+<section class="hero">
+<span class="badge">به‌زودی راه‌اندازی می‌شود</span>
+<h1>نویسنده هوشمند فارسی</h1>
+<p>متن‌های حرفه‌ای، مقاله، کپشن و محتوای شبکه‌های اجتماعی را به فارسی سلیس و حرفه‌ای بنویس.</p>
+<form>
+<input type="email" placeholder="ایمیلت را وارد کنید" required>
+<button>عضویت در لیست انتظار</button>
+</form>
+<p style="opacity:0.7; margin-top:10px;">بیش از ۱۲۰۰ نفر در صف انتظار هستند</p>
+</section>
+<section class="features">
+<div class="feat"><h3>فارسی محور</h3><p>آموزش دیده روی متن‌های فارسی اصیل</p></div>
+<div class="feat"><h3>سرعت بالا</h3><p>مقاله ۱۰۰۰ کلمه‌ای در کمتر از ۲ دقیقه</p></div>
+<div class="feat"><h3>قیمت منصفانه</h3><p>مخصوص کاربران ایرانی به تومان</p></div>
+</section>
+<footer>به‌زودی در اختیار شما</footer>
+</div>
+</body>
+</html>
